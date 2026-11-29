@@ -936,6 +936,32 @@
         "ai": 1
       },
       "checked_at": "2026-11-29T04:21:59.176815+00:00"
+    },
+    "211.233.33.228": {
+      "source": "ping0",
+      "risk_score": 65,
+      "native_ip": true,
+      "native_label": "原生 IP",
+      "scenario_stars": {
+        "tiktok": 1,
+        "cross_border_ecommerce": 1,
+        "social_media": 1,
+        "ai": 1
+      },
+      "checked_at": "2026-11-29T23:34:07.881197+00:00"
+    },
+    "219.79.242.89": {
+      "source": "ping0",
+      "risk_score": 11,
+      "native_ip": true,
+      "native_label": "原生 IP",
+      "scenario_stars": {
+        "tiktok": 5,
+        "cross_border_ecommerce": 5,
+        "social_media": 5,
+        "ai": 1
+      },
+      "checked_at": "2026-11-29T23:34:08.487398+00:00"
     }
   }
 }
