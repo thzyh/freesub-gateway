@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇦🇹 奥地利 (Austria) 03 - xiaohe",
-      "server": "ancient-haze-d203.vpnetwork3567.workers.dev",
+      "server": "104.21.44.113",
       "server_port": 443,
       "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
       "tls": {
@@ -36,11 +36,7 @@
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        ]
       },
       "transport": {
         "type": "ws",
@@ -51,12 +47,27 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇦🇹 奥地利 (Austria) 04 - xiaohe",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+      "server": "194.163.138.137",
+      "server_port": 443,
+      "uuid": "179b1898-1662-4085-907c-8717de536f2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "xray-vless-179b-farham4377.xhostd.app",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "xray-vless-179b-farham4377.xhostd.app"
+        }
+      }
     },
     {
       "type": "selector",
