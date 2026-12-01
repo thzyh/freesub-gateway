@@ -988,6 +988,19 @@
         "ai": 1
       },
       "checked_at": "2026-11-30T17:45:07.717276+00:00"
+    },
+    "112.119.113.109": {
+      "source": "ping0",
+      "risk_score": 9,
+      "native_ip": true,
+      "native_label": "原生 IP",
+      "scenario_stars": {
+        "tiktok": 5,
+        "cross_border_ecommerce": 5,
+        "social_media": 5,
+        "ai": 1
+      },
+      "checked_at": "2026-12-01T08:22:14.462429+00:00"
     }
   }
 }
