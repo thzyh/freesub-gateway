@@ -1001,6 +1001,32 @@
         "ai": 1
       },
       "checked_at": "2026-12-01T08:22:14.462429+00:00"
+    },
+    "12.217.32.106": {
+      "source": "ping0",
+      "risk_score": 8,
+      "native_ip": true,
+      "native_label": "原生 IP",
+      "scenario_stars": {
+        "tiktok": 5,
+        "cross_border_ecommerce": 5,
+        "social_media": 5,
+        "ai": 5
+      },
+      "checked_at": "2026-12-02T09:46:31.801088+00:00"
+    },
+    "116.48.34.227": {
+      "source": "ping0",
+      "risk_score": 21,
+      "native_ip": false,
+      "native_label": "广播 IP",
+      "scenario_stars": {
+        "tiktok": 1,
+        "cross_border_ecommerce": 1,
+        "social_media": 1,
+        "ai": 3
+      },
+      "checked_at": "2026-12-02T09:46:32.669451+00:00"
     }
   }
 }

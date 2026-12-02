@@ -1,6 +1,56 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T08:22:15.257868+00:00",
+  "generated_at": "2026-12-02T09:46:37.347832+00:00",
   "source_repository": "thzyh/freesub-gateway",
-  "candidates": []
+  "candidates": [
+    {
+      "candidate_id": "fs-7d4816220ea1a4eaa0967f70",
+      "protocol": "trojan",
+      "country": "US",
+      "exit_ip": "12.217.32.106",
+      "network_type": "residential",
+      "asn": 7018,
+      "isp": "AT&T Business",
+      "upstream_sources": [
+        "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt"
+      ],
+      "latency_ms": 276,
+      "speed_bps": 3880039,
+      "risk_score": 8,
+      "quality": {
+        "source": "ping0",
+        "risk_score": 8,
+        "native_ip": true,
+        "native_label": "原生 IP",
+        "scenario_stars": {
+          "tiktok": 5,
+          "cross_border_ecommerce": 5,
+          "social_media": 5,
+          "ai": 5
+        },
+        "checked_at": "2026-12-02T09:46:31.801088+00:00"
+      },
+      "risk_signals": {
+        "fraud_score": 5,
+        "ip_api_proxy": false,
+        "ip_api_hosting": false
+      },
+      "tested_at": "2026-12-02T09:46:29.572883+00:00",
+      "config": {
+        "type": "trojan",
+        "tag": "node",
+        "server": "12.217.32.106",
+        "server_port": 443,
+        "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
+        "tls": {
+          "enabled": true,
+          "server_name": "a7x2a06a22.boredgamings.xyz",
+          "insecure": false,
+          "alpn": [
+            "h2"
+          ]
+        }
+      }
+    }
+  ]
 }
