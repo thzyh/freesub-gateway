@@ -12,18 +12,11 @@
       "tls": {
         "enabled": true,
         "server_name": "3h-kazakhstan1.09vpn.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/vless/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
+        "path": "/vless/"
       }
     },
     {

@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T09:46:37.347832+00:00",
+  "generated_at": "2026-12-03T14:05:44.586376+00:00",
   "source_repository": "thzyh/freesub-gateway",
   "candidates": [
     {
-      "candidate_id": "fs-7d4816220ea1a4eaa0967f70",
+      "candidate_id": "fs-4705a526347ebbf66d0cec98",
       "protocol": "trojan",
       "country": "US",
       "exit_ip": "12.217.32.106",
@@ -12,10 +12,10 @@
       "asn": 7018,
       "isp": "AT&T Business",
       "upstream_sources": [
-        "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt"
+        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
       ],
-      "latency_ms": 276,
-      "speed_bps": 3880039,
+      "latency_ms": 241,
+      "speed_bps": 3237773,
       "risk_score": 8,
       "quality": {
         "source": "ping0",
@@ -35,7 +35,7 @@
         "ip_api_proxy": false,
         "ip_api_hosting": false
       },
-      "tested_at": "2026-12-02T09:46:29.572883+00:00",
+      "tested_at": "2026-12-03T14:05:39.892027+00:00",
       "config": {
         "type": "trojan",
         "tag": "node",
@@ -45,10 +45,7 @@
         "tls": {
           "enabled": true,
           "server_name": "a7x2a06a22.boredgamings.xyz",
-          "insecure": false,
-          "alpn": [
-            "h2"
-          ]
+          "insecure": false
         }
       }
     }
