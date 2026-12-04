@@ -1,53 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T09:28:36.645844+00:00",
+  "generated_at": "2026-12-04T20:10:02.414645+00:00",
   "source_repository": "thzyh/freesub-gateway",
-  "candidates": [
-    {
-      "candidate_id": "fs-4705a526347ebbf66d0cec98",
-      "protocol": "trojan",
-      "country": "US",
-      "exit_ip": "12.217.32.106",
-      "network_type": "residential",
-      "asn": 7018,
-      "isp": "AT&T Business",
-      "upstream_sources": [
-        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
-      ],
-      "latency_ms": 293,
-      "speed_bps": 2408288,
-      "risk_score": 8,
-      "quality": {
-        "source": "ping0",
-        "risk_score": 8,
-        "native_ip": true,
-        "native_label": "原生 IP",
-        "scenario_stars": {
-          "tiktok": 5,
-          "cross_border_ecommerce": 5,
-          "social_media": 5,
-          "ai": 5
-        },
-        "checked_at": "2026-12-02T09:46:31.801088+00:00"
-      },
-      "risk_signals": {
-        "fraud_score": 6,
-        "ip_api_proxy": false,
-        "ip_api_hosting": false
-      },
-      "tested_at": "2026-12-04T09:28:26.601370+00:00",
-      "config": {
-        "type": "trojan",
-        "tag": "node",
-        "server": "12.217.32.106",
-        "server_port": 443,
-        "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
-        "tls": {
-          "enabled": true,
-          "server_name": "a7x2a06a22.boredgamings.xyz",
-          "insecure": false
-        }
-      }
-    }
-  ]
+  "candidates": []
 }

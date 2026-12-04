@@ -41,25 +41,22 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 03 - xiaohe",
-      "server": "93.152.207.129",
+      "server": "77.83.247.149",
       "server_port": 443,
-      "uuid": "a3b65e6f-da5e-408b-ad9a-e3f648e6ccec",
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "eb8169g.fi21.hopnode.icu",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "LPqRbhd020-u9Lm1VtknigsaXl9NDG8a9JMzIM-VTw8",
-          "short_id": "c38562fdef3aacd2"
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "7ca71fc7a469"
       }
     },
     {
