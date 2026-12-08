@@ -1,64 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T17:49:47.729861+00:00",
+  "generated_at": "2026-12-08T05:57:20.059390+00:00",
   "source_repository": "thzyh/freesub-gateway",
-  "candidates": [
-    {
-      "candidate_id": "fs-0f29ddf5e43b2ea5fa0772dd",
-      "protocol": "vless",
-      "country": "CA",
-      "exit_ip": "206.172.253.163",
-      "network_type": "residential",
-      "asn": 577,
-      "isp": "Bell Canada",
-      "upstream_sources": [
-        "https://raw.githubusercontent.com/10ium/telegram-configs-collector/main/security/tls"
-      ],
-      "latency_ms": 359,
-      "speed_bps": 1386493,
-      "risk_score": 8,
-      "quality": {
-        "source": "ping0",
-        "risk_score": 8,
-        "native_ip": true,
-        "native_label": "原生 IP",
-        "scenario_stars": {
-          "tiktok": 5,
-          "cross_border_ecommerce": 5,
-          "social_media": 5,
-          "ai": 5
-        },
-        "checked_at": "2026-12-07T17:49:42.241392+00:00"
-      },
-      "risk_signals": {
-        "fraud_score": 5,
-        "ip_api_proxy": false,
-        "ip_api_hosting": false
-      },
-      "tested_at": "2026-12-07T17:49:13.792243+00:00",
-      "config": {
-        "type": "vless",
-        "tag": "node",
-        "server": "184.107.141.234",
-        "server_port": 443,
-        "uuid": "bf4d05cd-d7b3-44c5-96d2-7588d771f6ec",
-        "tls": {
-          "enabled": true,
-          "server_name": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev",
-          "insecure": false,
-          "utls": {
-            "enabled": true,
-            "fingerprint": "chrome"
-          }
-        },
-        "transport": {
-          "type": "ws",
-          "path": "/vless",
-          "headers": {
-            "Host": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev"
-          }
-        }
-      }
-    }
-  ]
+  "candidates": []
 }
