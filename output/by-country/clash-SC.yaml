@@ -16,7 +16,7 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   server: 45.145.56.45
   port: 443
@@ -31,17 +31,6 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  server: 132.243.223.7
-  port: 443
-  udp: true
-  type: trojan
-  password: RYu8qCUwDP80Ts6d36977u6o0ea1qb0U
-  sni: fl.global-cdn.org
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ajv
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
   server: ec5a2bg.es2.hopnode.icu
   port: 443
   udp: true
@@ -64,7 +53,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,6 +61,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
 rules:
 - MATCH,PROXIES

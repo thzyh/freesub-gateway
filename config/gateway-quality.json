@@ -1144,6 +1144,19 @@
         "ai": 1
       },
       "checked_at": "2026-12-07T17:49:43.711305+00:00"
+    },
+    "183.179.145.26": {
+      "source": "ping0",
+      "risk_score": 33,
+      "native_ip": true,
+      "native_label": "原生 IP",
+      "scenario_stars": {
+        "tiktok": 1,
+        "cross_border_ecommerce": 1,
+        "social_media": 1,
+        "ai": 1
+      },
+      "checked_at": "2026-12-11T04:59:55.218512+00:00"
     }
   }
 }
