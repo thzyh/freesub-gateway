@@ -1157,6 +1157,19 @@
         "ai": 1
       },
       "checked_at": "2026-12-11T04:59:55.218512+00:00"
+    },
+    "38.17.65.235": {
+      "source": "ping0",
+      "risk_score": 78,
+      "native_ip": false,
+      "native_label": "广播 IP",
+      "scenario_stars": {
+        "tiktok": 1,
+        "cross_border_ecommerce": 1,
+        "social_media": 1,
+        "ai": 1
+      },
+      "checked_at": "2026-12-14T02:52:18.414192+00:00"
     }
   }
 }
