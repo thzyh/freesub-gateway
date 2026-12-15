@@ -5,11 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
+  server: 89.105.208.118
+  port: 2083
+  udp: true
+  type: vless
+  uuid: 34cc7dc4-021d-4dc1-852a-a432c4c01750
+  tls: true
+  servername: onecloudstream.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
   server: 187.52.45.179
   port: 34812
   udp: true
   type: vless
-  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
+  uuid: a449d403-11e5-4378-a215-b9b3c1c4e21d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -25,11 +38,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 02 - xiaohe
 rules:
 - MATCH,PROXIES
