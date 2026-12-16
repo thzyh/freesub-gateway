@@ -32,8 +32,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: edge
 - name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
-  server: 138.199.55.230
-  port: 1270
+  server: 151.247.88.87
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -54,7 +54,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
-  server: 62.93.166.155
+  server: 62.93.166.168
   port: 52014
   udp: true
   type: vless
@@ -79,22 +79,11 @@ proxies:
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 08 - xiaohe
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 09 - xiaohe
   server: 109.66.98.59
   port: 443
   udp: true
   type: vless
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  uuid: 38fb8354-b664-4c72-b33b-38ff00021b6c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -102,8 +91,8 @@ proxies:
     short-id: 174f04d72624a174
   servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 10 - xiaohe
-  server: 62.93.166.168
+- name: 🇸🇪 瑞典 (Sweden) 09 - xiaohe
+  server: 62.93.166.155
   port: 52014
   udp: true
   type: vless
@@ -129,7 +118,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 07 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 08 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -144,6 +132,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 07 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 08 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
 rules:
 - MATCH,PROXIES
