@@ -18,6 +18,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe
+  server: 87.82.206.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
   server: 82.24.154.90
   port: 443
   udp: true
@@ -29,17 +40,6 @@ proxies:
     short-id: 0b33dbeefa773325
   servername: e842det.lv1.hopnode.icu
   client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe
-  server: 87.82.206.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
