@@ -1,6 +1,54 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T11:50:19.484713+00:00",
+  "generated_at": "2026-12-18T17:08:13.756070+00:00",
   "source_repository": "thzyh/freesub-gateway",
-  "candidates": []
+  "candidates": [
+    {
+      "candidate_id": "fs-add4029d4d14084be679b601",
+      "protocol": "trojan",
+      "country": "TW",
+      "exit_ip": "118.170.64.82",
+      "network_type": "residential",
+      "asn": 3462,
+      "isp": "Chunghwa Telecom",
+      "upstream_sources": [
+        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
+        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
+      ],
+      "latency_ms": 650,
+      "speed_bps": 327046,
+      "risk_score": 8,
+      "quality": {
+        "source": "ping0",
+        "risk_score": 8,
+        "native_ip": true,
+        "native_label": "原生 IP",
+        "scenario_stars": {
+          "tiktok": 5,
+          "cross_border_ecommerce": 5,
+          "social_media": 5,
+          "ai": 5
+        },
+        "checked_at": "2026-12-18T17:08:12.138258+00:00"
+      },
+      "risk_signals": {
+        "fraud_score": 0,
+        "ip_api_proxy": false,
+        "ip_api_hosting": false
+      },
+      "tested_at": "2026-12-18T17:07:48.487965+00:00",
+      "config": {
+        "type": "trojan",
+        "tag": "node",
+        "server": "pqhinet.lajichang.xyz",
+        "server_port": 2053,
+        "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+        "tls": {
+          "enabled": true,
+          "server_name": "bing.com",
+          "insecure": true
+        }
+      }
+    }
+  ]
 }
