@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T21:30:02.717527+00:00",
+  "generated_at": "2026-12-19T03:01:56.462328+00:00",
   "source_repository": "thzyh/freesub-gateway",
   "candidates": [
     {
@@ -15,8 +15,8 @@
         "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
         "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
       ],
-      "latency_ms": 1041,
-      "speed_bps": 1017920,
+      "latency_ms": 851,
+      "speed_bps": 1264576,
       "risk_score": 10,
       "quality": {
         "source": "ping0",
@@ -36,7 +36,7 @@
         "ip_api_proxy": false,
         "ip_api_hosting": false
       },
-      "tested_at": "2026-12-18T21:29:41.156605+00:00",
+      "tested_at": "2026-12-19T03:00:54.938992+00:00",
       "config": {
         "type": "trojan",
         "tag": "node",
