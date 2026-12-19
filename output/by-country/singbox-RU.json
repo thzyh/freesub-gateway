@@ -6,25 +6,22 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "82.24.145.129",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "server": "188.130.139.13",
+      "server_port": 8506,
+      "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ffde8dg.es21.yarrowly.pics",
+        "server_name": "figuno.karzino-connected.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY",
-          "short_id": "88c86fe6c5ac2b31"
+          "fingerprint": "chrome"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "f281e9617e16"
       }
     },
     {
