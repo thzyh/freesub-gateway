@@ -54,8 +54,20 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "trojan",
       "tag": "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "e9f9014a-5c7e-4110-92bf-3823df3d1398",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe",
       "server": "194.38.23.137",
       "server_port": 51348,
       "method": "chacha20-ietf-poly1305",
@@ -70,7 +82,8 @@
         "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe"
       ]
     },
     {
@@ -81,7 +94,8 @@
         "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
