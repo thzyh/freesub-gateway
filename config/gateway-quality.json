@@ -1248,6 +1248,19 @@
         "ai": 1
       },
       "checked_at": "2026-12-22T04:45:37.451149+00:00"
+    },
+    "126.8.201.196": {
+      "source": "ping0",
+      "risk_score": 4,
+      "native_ip": true,
+      "native_label": "原生 IP",
+      "scenario_stars": {
+        "tiktok": 5,
+        "cross_border_ecommerce": 5,
+        "social_media": 5,
+        "ai": 5
+      },
+      "checked_at": "2026-12-23T12:56:34.082225+00:00"
     }
   }
 }

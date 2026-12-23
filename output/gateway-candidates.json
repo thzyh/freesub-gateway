@@ -1,8 +1,63 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T03:57:46.360009+00:00",
+  "generated_at": "2026-12-23T12:56:35.236278+00:00",
   "source_repository": "thzyh/freesub-gateway",
   "candidates": [
+    {
+      "candidate_id": "fs-8508933944600352edb52d40",
+      "protocol": "vless",
+      "country": "JP",
+      "exit_ip": "126.8.201.196",
+      "network_type": "residential",
+      "asn": 17676,
+      "isp": "SoftBank Corp.",
+      "upstream_sources": [
+        "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt"
+      ],
+      "latency_ms": 1261,
+      "speed_bps": 759884,
+      "risk_score": 4,
+      "quality": {
+        "source": "ping0",
+        "risk_score": 4,
+        "native_ip": true,
+        "native_label": "原生 IP",
+        "scenario_stars": {
+          "tiktok": 5,
+          "cross_border_ecommerce": 5,
+          "social_media": 5,
+          "ai": 5
+        },
+        "checked_at": "2026-12-23T12:56:34.082225+00:00"
+      },
+      "risk_signals": {
+        "fraud_score": 2,
+        "ip_api_proxy": false,
+        "ip_api_hosting": false
+      },
+      "tested_at": "2026-12-23T12:56:14.344216+00:00",
+      "config": {
+        "type": "vless",
+        "tag": "node",
+        "server": "216.144.233.50",
+        "server_port": 23103,
+        "uuid": "1b777abb-e104-408e-b2a0-db3a38f433e4",
+        "flow": "xtls-rprx-vision",
+        "tls": {
+          "enabled": true,
+          "server_name": "www.bing.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw",
+            "short_id": "68fe8b46be07cec2"
+          }
+        }
+      }
+    },
     {
       "candidate_id": "fs-a0b0dc0ef86ec843d41c5e2e",
       "protocol": "trojan",
@@ -15,8 +70,8 @@
         "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
         "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
       ],
-      "latency_ms": 1003,
-      "speed_bps": 1074578,
+      "latency_ms": 969,
+      "speed_bps": 1174884,
       "risk_score": 15,
       "quality": {
         "source": "ping0",
@@ -36,7 +91,7 @@
         "ip_api_proxy": false,
         "ip_api_hosting": false
       },
-      "tested_at": "2026-12-23T03:57:40.838848+00:00",
+      "tested_at": "2026-12-23T12:56:15.278044+00:00",
       "config": {
         "type": "trojan",
         "tag": "node",
