@@ -1,6 +1,56 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T12:09:05.041595+00:00",
+  "generated_at": "2026-12-26T21:18:04.821022+00:00",
   "source_repository": "thzyh/freesub-gateway",
-  "candidates": []
+  "candidates": [
+    {
+      "candidate_id": "fs-70d42290e448e37789cd054b",
+      "protocol": "vmess",
+      "country": "JP",
+      "exit_ip": "126.25.69.241",
+      "network_type": "residential",
+      "asn": 17676,
+      "isp": "SoftBank Corp.",
+      "upstream_sources": [
+        "https://raw.githubusercontent.com/10ium/HiN-VPN/main/subscription/base64/mix"
+      ],
+      "latency_ms": 708,
+      "speed_bps": 1204889,
+      "risk_score": 6,
+      "quality": {
+        "source": "ping0",
+        "risk_score": 6,
+        "native_ip": true,
+        "native_label": "原生 IP",
+        "scenario_stars": {
+          "tiktok": 5,
+          "cross_border_ecommerce": 5,
+          "social_media": 5,
+          "ai": 5
+        },
+        "checked_at": "2026-12-26T21:18:03.472441+00:00"
+      },
+      "risk_signals": {
+        "fraud_score": 2,
+        "ip_api_proxy": false,
+        "ip_api_hosting": false
+      },
+      "tested_at": "2026-12-26T21:17:46.333034+00:00",
+      "config": {
+        "type": "vmess",
+        "tag": "node",
+        "server": "126.25.69.241",
+        "server_port": 2082,
+        "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+        "security": "auto",
+        "transport": {
+          "type": "ws",
+          "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
+          "headers": {
+            "Host": "www.bing.com"
+          }
+        }
+      }
+    }
+  ]
 }
