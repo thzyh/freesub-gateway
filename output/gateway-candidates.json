@@ -1,25 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T12:23:59.588134+00:00",
+  "generated_at": "2026-12-27T21:47:53.036498+00:00",
   "source_repository": "thzyh/freesub-gateway",
   "candidates": [
     {
-      "candidate_id": "fs-70d42290e448e37789cd054b",
-      "protocol": "vmess",
-      "country": "JP",
-      "exit_ip": "126.25.69.241",
+      "candidate_id": "fs-a0b0dc0ef86ec843d41c5e2e",
+      "protocol": "trojan",
+      "country": "TW",
+      "exit_ip": "111.252.183.137",
       "network_type": "residential",
-      "asn": 17676,
-      "isp": "SoftBank Corp.",
+      "asn": 3462,
+      "isp": "Chunghwa Telecom",
       "upstream_sources": [
-        "https://raw.githubusercontent.com/10ium/HiN-VPN/main/subscription/base64/mix"
+        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
+        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
       ],
-      "latency_ms": 708,
-      "speed_bps": 1258374,
-      "risk_score": 6,
+      "latency_ms": 1153,
+      "speed_bps": 74965,
+      "risk_score": 4,
       "quality": {
         "source": "ping0",
-        "risk_score": 6,
+        "risk_score": 4,
         "native_ip": true,
         "native_label": "原生 IP",
         "scenario_stars": {
@@ -28,27 +29,24 @@
           "social_media": 5,
           "ai": 5
         },
-        "checked_at": "2026-12-26T21:18:03.472441+00:00"
+        "checked_at": "2026-12-27T21:47:51.986277+00:00"
       },
       "risk_signals": {
-        "fraud_score": 2,
+        "fraud_score": 0,
         "ip_api_proxy": false,
         "ip_api_hosting": false
       },
-      "tested_at": "2026-12-27T12:23:49.015968+00:00",
+      "tested_at": "2026-12-27T21:47:09.215121+00:00",
       "config": {
-        "type": "vmess",
+        "type": "trojan",
         "tag": "node",
-        "server": "126.25.69.241",
-        "server_port": 2082,
-        "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
-        "security": "auto",
-        "transport": {
-          "type": "ws",
-          "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
-          "headers": {
-            "Host": "www.bing.com"
-          }
+        "server": "iikk.j7qe.47mb.a.rros.cc",
+        "server_port": 9444,
+        "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+        "tls": {
+          "enabled": true,
+          "server_name": "iikk.j7qe.47mb.a.rros.cc",
+          "insecure": true
         }
       }
     }
