@@ -1300,6 +1300,19 @@
         "ai": 5
       },
       "checked_at": "2026-12-27T21:47:51.986277+00:00"
+    },
+    "157.173.27.140": {
+      "source": "ping0",
+      "risk_score": 19,
+      "native_ip": false,
+      "native_label": "广播 IP",
+      "scenario_stars": {
+        "tiktok": 1,
+        "cross_border_ecommerce": 1,
+        "social_media": 1,
+        "ai": 3
+      },
+      "checked_at": "2026-12-28T15:10:39.014544+00:00"
     }
   }
 }
