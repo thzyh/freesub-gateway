@@ -1313,6 +1313,19 @@
         "ai": 3
       },
       "checked_at": "2026-12-28T15:10:39.014544+00:00"
+    },
+    "103.225.22.54": {
+      "source": "ping0",
+      "risk_score": 12,
+      "native_ip": true,
+      "native_label": "原生 IP",
+      "scenario_stars": {
+        "tiktok": 5,
+        "cross_border_ecommerce": 5,
+        "social_media": 5,
+        "ai": 1
+      },
+      "checked_at": "2026-12-29T14:16:24.014431+00:00"
     }
   }
 }

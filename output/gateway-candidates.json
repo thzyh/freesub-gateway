@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T15:10:40.344869+00:00",
+  "generated_at": "2026-12-29T14:16:25.285651+00:00",
   "source_repository": "thzyh/freesub-gateway",
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "upstream_sources": [
         "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
       ],
-      "latency_ms": 528,
-      "speed_bps": 1502286,
+      "latency_ms": 535,
+      "speed_bps": 1617635,
       "risk_score": 6,
       "quality": {
         "source": "ping0",
@@ -35,7 +35,7 @@
         "ip_api_proxy": false,
         "ip_api_hosting": false
       },
-      "tested_at": "2026-12-28T15:09:35.165781+00:00",
+      "tested_at": "2026-12-29T14:15:54.810843+00:00",
       "config": {
         "type": "vmess",
         "tag": "node",
@@ -46,6 +46,53 @@
         "transport": {
           "type": "ws",
           "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
+        }
+      }
+    },
+    {
+      "candidate_id": "fs-a0b0dc0ef86ec843d41c5e2e",
+      "protocol": "trojan",
+      "country": "TW",
+      "exit_ip": "111.252.183.137",
+      "network_type": "residential",
+      "asn": 3462,
+      "isp": "Chunghwa Telecom",
+      "upstream_sources": [
+        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
+        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
+      ],
+      "latency_ms": 900,
+      "speed_bps": 1453270,
+      "risk_score": 4,
+      "quality": {
+        "source": "ping0",
+        "risk_score": 4,
+        "native_ip": true,
+        "native_label": "原生 IP",
+        "scenario_stars": {
+          "tiktok": 5,
+          "cross_border_ecommerce": 5,
+          "social_media": 5,
+          "ai": 5
+        },
+        "checked_at": "2026-12-27T21:47:51.986277+00:00"
+      },
+      "risk_signals": {
+        "fraud_score": 0,
+        "ip_api_proxy": false,
+        "ip_api_hosting": false
+      },
+      "tested_at": "2026-12-29T14:16:07.779562+00:00",
+      "config": {
+        "type": "trojan",
+        "tag": "node",
+        "server": "iikk.j7qe.47mb.a.rros.cc",
+        "server_port": 9444,
+        "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+        "tls": {
+          "enabled": true,
+          "server_name": "iikk.j7qe.47mb.a.rros.cc",
+          "insecure": true
         }
       }
     }
