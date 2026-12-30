@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T04:05:42.518327+00:00",
+  "generated_at": "2026-12-30T13:28:21.101828+00:00",
   "source_repository": "thzyh/freesub-gateway",
   "candidates": [
     {
@@ -12,10 +12,10 @@
       "asn": 17676,
       "isp": "SoftBank Corp.",
       "upstream_sources": [
-        "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
+        "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt"
       ],
-      "latency_ms": 750,
-      "speed_bps": 1297053,
+      "latency_ms": 522,
+      "speed_bps": 1833832,
       "risk_score": 6,
       "quality": {
         "source": "ping0",
@@ -35,7 +35,7 @@
         "ip_api_proxy": false,
         "ip_api_hosting": false
       },
-      "tested_at": "2026-12-30T04:05:05.989276+00:00",
+      "tested_at": "2026-12-30T13:27:28.321980+00:00",
       "config": {
         "type": "vmess",
         "tag": "node",
@@ -61,8 +61,8 @@
         "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
         "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt"
       ],
-      "latency_ms": 1074,
-      "speed_bps": 950791,
+      "latency_ms": 957,
+      "speed_bps": 148186,
       "risk_score": 4,
       "quality": {
         "source": "ping0",
@@ -82,7 +82,7 @@
         "ip_api_proxy": false,
         "ip_api_hosting": false
       },
-      "tested_at": "2026-12-30T04:05:02.231281+00:00",
+      "tested_at": "2026-12-30T13:27:53.508072+00:00",
       "config": {
         "type": "trojan",
         "tag": "node",
