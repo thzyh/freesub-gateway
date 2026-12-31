@@ -1182,7 +1182,7 @@
         "social_media": 3,
         "ai": 4
       },
-      "checked_at": "2026-12-24T13:03:13.127786+00:00"
+      "checked_at": "2026-12-31T23:05:09.488480+00:00"
     },
     "76.196.109.142": {
       "source": "ping0",
@@ -1326,6 +1326,19 @@
         "ai": 1
       },
       "checked_at": "2026-12-29T14:16:24.014431+00:00"
+    },
+    "111.252.178.159": {
+      "source": "ping0",
+      "risk_score": 16,
+      "native_ip": true,
+      "native_label": "原生 IP",
+      "scenario_stars": {
+        "tiktok": 5,
+        "cross_border_ecommerce": 5,
+        "social_media": 5,
+        "ai": 5
+      },
+      "checked_at": "2026-12-31T23:05:09.953122+00:00"
     }
   }
 }
